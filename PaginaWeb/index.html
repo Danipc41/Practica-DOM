@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Electronica</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Tienda Electronica</h1>
+        <div class="search-bar">
+            <input type="text" placeholder="Buscar productos..." id="search-input">
+        </div>
+    </header>
+    
+    <main>
+        <section class="filters">
+            <div class="filter-group">
+                <h3>Categorías</h3>
+                <div class="filter-options">
+                    <label><input type="checkbox" value="Portátiles"> Portátiles</label>
+                    <label><input type="checkbox" value="Componentes"> Componentes</label>
+                    <label><input type="checkbox" value="Periféricos"> Periféricos</label>
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <h3>Precio máximo</h3>
+                <input type="range" min="50" max="1000" step="50" value="1000" id="price-range">
+                <span id="price-value">1000€</span>
+            </div>
+        </section>
+        
+        <section class="products-grid" id="products-container">
+        </section>
+    </main>
+    
+    <footer>
+        <p>Tienda Electronica</p>
+    </footer>
+</body>
+</html>
